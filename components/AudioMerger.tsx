@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { useState, useRef, useCallback, useEffect, type DragEvent } from 'react';
 import {
   DndContext,
@@ -308,9 +309,11 @@ export default function AudioMerger() {
         <header className="mb-3">
           <div className="flex items-center justify-between">
             <div>
-              <h1 className="text-2xl font-semibold text-content tracking-tight">
-                Audio Merger
-              </h1>
+              <Link href="/">
+                <h1 className="text-2xl font-semibold text-content tracking-tight hover:text-accent transition-colors duration-150 cursor-pointer">
+                  Audio Merger
+                </h1>
+              </Link>
               <p className="text-content-muted text-sm mt-1">
                 音声ファイルをブラウザ上で結合・ダウンロードできます
               </p>
